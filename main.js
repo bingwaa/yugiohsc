@@ -11,7 +11,8 @@
     { code: 'NE04', file: 'NE04.html', title: '万象包 -次元深暗-' },
     { code: 'PASO', file: 'PASO.html', title: '骄傲与灵魂+补缀包' },
     { code: '27UP', file: '27UP1.html', title: '究极参赛包 27Vol.1' },
-    { code: 'RC05', file: 'RC05.html', title: '稀有典藏包 -名场巅峰篇-' }
+    { code: 'RC05', file: 'RC05.html', title: '稀有典藏包 -名场巅峰篇-' },
+    { code: '27OW', file: '27OW1.html', title: '公认店凯旋包 27Vol.1' }
   ];
   const DAY = 86400000;
   const RECENT_DAYS = 5;
